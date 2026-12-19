@@ -1,0 +1,1 @@
+find a realworld example which use derivative calculations of x**2 or higher and test the directed derivative points idea
